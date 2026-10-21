@@ -186,7 +186,7 @@ function HomePageContent({
               <div>
                 <span className="font-mono text-xs uppercase tracking-wide text-brass">Experience</span>
                 <p className="mt-2 text-sm leading-relaxed text-ink/70">
-                  Years teaching IELTS across Ireland, Italy, Switzerland, Poland, China, Vietnam,
+                  Seven years teaching IELTS and 17 years teaching internationally across Ireland, Italy, Switzerland, Poland, China, Vietnam,
                   Mexico, and Malawi, plus
                   extensive online coaching — working with students of every age and
                   background, from teenagers to senior executives.
