@@ -84,6 +84,12 @@ function HomePageContent({
                 Request a consultation
               </Link>
               <Link
+                href="/free-class"
+                className="rounded-full bg-brass px-6 py-3 text-sm font-medium text-white shadow-md ring-4 ring-brass/20 transition-transform hover:-translate-y-0.5"
+              >
+                🎁 Get a free class
+              </Link>
+              <Link
                 href="/quiz"
                 className="text-sm font-medium text-ink/70 underline decoration-line underline-offset-4 hover:text-brass"
               >
