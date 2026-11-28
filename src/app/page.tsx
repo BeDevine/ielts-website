@@ -334,6 +334,7 @@ function HomePageContent({
           <span>© {new Date().getFullYear()} TRIELTS.</span>
           <div className="flex flex-wrap justify-center gap-4 sm:gap-6">
             <Link href="/faq" className="hover:text-brass">FAQ</Link>
+            <Link href="/free-class" className="hover:text-brass">Free class</Link>
             <Link href="/about" className="hover:text-brass">
               About
             </Link>

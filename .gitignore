@@ -7,3 +7,6 @@ node_modules
 next-env.d.ts
 .vercel
 .env*
+
+# one-off tip scheduling scripts
+prisma/*add-tips*.ts
