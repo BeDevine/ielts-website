@@ -78,7 +78,7 @@ const GROUPS: { title: string; items: QA[] }[] = [
       },
       {
         q: "How much does IELTS coaching cost?",
-        a: "£129 per 50-minute session, or less per session with a package: £120 each for 5, £110 each for 10, and £95 each for 20 sessions. The price is per session, not per person.",
+        a: "£39 per 50-minute session, or less per session with a package: £37 each for 5, £35 each for 10, and £32 each for 20 sessions. The price is per session, not per person.",
       },
       {
         q: "Can I bring colleagues or family to a session?",
