@@ -10,3 +10,4 @@ next-env.d.ts
 
 # one-off tip scheduling scripts
 prisma/*add-tips*.ts
+*.tsbuildinfo
