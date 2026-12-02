@@ -119,6 +119,31 @@ function HomePageContent({
         </div>
       </section>
 
+      {/* Why learn with me directly */}
+      <section className="border-t border-line">
+        <div className="mx-auto max-w-6xl px-6 py-16 md:py-20">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-brass">Why learn directly with me</p>
+          <h2 className="mt-3 font-display text-2xl text-ink md:text-3xl">A qualified coach, not a tutor marketplace</h2>
+          <p className="mt-3 max-w-2xl text-ink/65">Big tutoring platforms are convenient, but you pay for the platform as well as the teaching. Working with me directly is simpler, and better value.</p>
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              { title: "The same coach, every session", copy: "You work with me from start to finish. No rotating tutors, no starting over: I know your scores, your weak spots and your deadline." },
+              { title: "Your fee goes to teaching", copy: "No platform taking a cut of every lesson. That's how a PGCE-qualified teacher with 17 years' experience can offer rates this low." },
+              { title: "Qualified, not just fluent", copy: "A PGCE-qualified teacher with seven years of IELTS teaching, across Cambridge, IB and AP classrooms in eight countries." },
+              { title: "Bring others at no extra cost", copy: "You pay per session, not per person. Study with a colleague, partner or friend for the same price." },
+              { title: "A free start", copy: "A free consultation to plan your preparation, and a free class when you share TRIELTS with a friend." },
+              { title: "Talk to me directly", copy: "Message me with questions, reschedule with 24 hours' notice, and organisations can arrange invoicing and progress reports." },
+            ].map((item) => (
+              <div key={item.title} className="rounded-2xl border border-line bg-white p-6">
+                <span className="text-brass">✓</span>
+                <h3 className="mt-2 font-display text-lg text-ink">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-ink/65">{item.copy}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Three audience tracks */}
       <section className="border-t border-line bg-mist">
         <div className="mx-auto max-w-6xl px-6 py-16 md:py-20">
